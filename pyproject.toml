@@ -4,8 +4,8 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "rgwitness"
-version = "0.1.0"
-authors = [{name = "Anish Pentyala"}]
+version = "0.1.1"
+authors = [{name = "zq9hlt0"}]
 keywords = ["parquet", "data-validation", "pyarrow", "row-groups"]
 description = "Check Parquet row-group statistics against unfiltered decoded values"
 requires-python = ">=3.10"
@@ -14,9 +14,9 @@ license = {text = "MIT"}
 readme = "README.md"
 
 [project.urls]
-Homepage = "https://github.com/anishpentyala/rgwitness"
-Repository = "https://github.com/anishpentyala/rgwitness"
-Issues = "https://github.com/anishpentyala/rgwitness/issues"
+Homepage = "https://github.com/zq9hlt0/rgwitness"
+Repository = "https://github.com/zq9hlt0/rgwitness"
+Issues = "https://github.com/zq9hlt0/rgwitness/issues"
 
 [project.scripts]
 rgwitness = "rgwitness.__main__:entrypoint"
